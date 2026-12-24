@@ -140,5 +140,5 @@ Pencereler: mini sepet, mobil menü, mobil filtre, adres modalı, giriş modalı
 
 ## Bilinen eksikler
 
-1. Git geçmişinde 1 commit vardır. PDF 50+ commit ister.
+1. Git geçmişinde 12 commit vardır. PDF 50+ commit ister.
 2. Demo videosu, GitHub erişimi ve sözlü savunma öğrenciye aittir.

@@ -42,5 +42,5 @@ Genel sayfalar title, description, Open Graph ve Twitter kartı üretir. Veri ç
 
 ## Bilinen sınırlar
 
-1. Git geçmişinde 1 commit vardır. PDF 50+ commit ister. Commit geçmişi öğrenciye aittir.
+1. Git geçmişinde 12 commit vardır. PDF 50+ commit ister. Commit geçmişi öğrenciye aittir.
 2. Demo videosu, GitHub erişimi ve sözlü savunma öğrenciye aittir.
