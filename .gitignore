@@ -1,18 +1,21 @@
 node_modules/
 dist/
+.nuxt/
+.output/
+.data/
 .DS_Store
 *.log
 .env
 .env.local
-client/dist/
 .vscode/
 .idea/
 .cursor/
 *.tmp
 
-# SQLite runtime sidecars (DB itself tracked via Git LFS)
-*.sqlite-wal
-*.sqlite-shm
+# SQLite runtime leftovers from the previous stack
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
 
 # Local scrape / CDP leftovers
 _cdp_chunk_*.json
