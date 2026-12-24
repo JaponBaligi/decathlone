@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "deals",
+    "title": "Fırsatlar",
+    "description": "İndirimli Decathlon ürünleri ve sezon fırsatları.",
+    "to": "/deals"
+  },
+  {
+    "slug": "indirimler",
+    "title": "İndirimler",
+    "description": "Seçili spor ürünlerinde indirim.",
+    "to": "/deals/indirimler"
+  },
+  {
+    "slug": "kis-urunleri",
+    "title": "Kış Ürünleri",
+    "description": "Mont, polar, bot ve kış aksesuarları.",
+    "to": "/tum-urunler/kis-urunleri"
+  }
+]

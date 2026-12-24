@@ -1,0 +1,38 @@
+{
+  "popularSlugs": [
+    "outdoor-paslanmaz-celik-termos-07l",
+    "erkek-outdoor-su-gecirmez-kar-montu-nh500",
+    "cocuk-futbol-termal-iclik-keepdry",
+    "uv-korumali-semsiye-125cm-profilter",
+    "proforce-plastik-kettlebell-10kg",
+    "erkek-outdoor-polar-mont-mh500",
+    "usr-root-201-badminton-raket-seti",
+    "futbol-topu-5-numara-fifa",
+    "yoga-roller-33cm-siyah",
+    "yetiskin-tenis-raketi-tr-easy-graph-lite"
+  ],
+  "featuredSlugs": [
+    "yetiskin-scooter-acik-yesil-t7xl",
+    "fitness-mati-15mm-bordo",
+    "arena-yaris-yuzucu-gozlugu-python-mirror",
+    "teleskopik-surf-kamis-symbios-500",
+    "cocuk-scooteri-3-tekerlekli-mavi-btwin-b100",
+    "tenis-topu-3-adet-turuncu-tb110",
+    "arena-baskili-silikon-yuzucu-bonesi-print-2",
+    "mini-futbol-topu-sampiyonlar-ligi-finali-2526",
+    "cocuk-boks-eldiveni-kirmizi",
+    "usr-blast-ittf-onayli-masa-tenisi-raketi"
+  ],
+  "layeredSlugs": [
+    "erkek-sicak-tutan-ust-kayak-termal-icligi-bl-100",
+    "erkek-kayak-snowboard-montu-siyah-100",
+    "erkek-outdoor-polar-bej-mh500",
+    "erkek-termal-alt-kayak-icligi-bl-100"
+  ],
+  "services": [
+    { "title": "Kişiselleştirme", "to": "/sayfa/atolye" },
+    { "title": "Kurumsal Satış", "to": "/sayfa/bize-ulasin" },
+    { "title": "Mağazadan Teslim", "to": "/sayfa/magazadan-teslim" },
+    { "title": "Member Avantajları", "to": "/sayfa/member-avantajlari" }
+  ]
+}

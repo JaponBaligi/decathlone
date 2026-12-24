@@ -1,0 +1,20 @@
+[
+  {
+    "id": "hero-winter",
+    "title": "Kış ürünleri",
+    "to": "/tum-urunler/kis-urunleri",
+    "image": "/images/home/hero-main.jpg"
+  },
+  {
+    "id": "hero-deals",
+    "title": "Fırsatlar",
+    "to": "/deals",
+    "image": "/images/home/hero-deals.jpg"
+  },
+  {
+    "id": "promo-shipping",
+    "title": "Mağazadan teslim",
+    "to": "/sayfa/magazadan-teslim",
+    "image": "/images/home/highlight-app.jpg"
+  }
+]
